@@ -19,3 +19,10 @@ svgShape("M 1,2 L 7,8 V 2");   //  draws a triangle with start x,y at 1,2
 svgShape("m 9,2 6,6 V 2");     //  same triangle as above with start x,y at 9,2
 ```
 Note in the second example that subsequent points are added relative to the start point because m is lowercase
+
+in command format
+```
+M(1,2) L(7,8) V(2);
+m([9,2,6,6]) V(2);
+```
+Note in the second example that a list is used to pass the 4 values while in the first example x and y value are passed as separate numbers.
