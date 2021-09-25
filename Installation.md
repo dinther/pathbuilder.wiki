@@ -10,5 +10,5 @@ Copy and paste the code block below in a new empty openSCAD project to test that
 ```
 include <pathbuilder.scad>
 
-svgShape("m 0 0 32chamfer10h20fillet2v10segment10 10 10h10fillet2v-10fillet2l35 20fillet2L40 50fillet2v-10h-10Segment0 10-30z");
+svgShape("m 0 0chamfer8h20fillet2v20fillet10h20v-10fillet2l35 20fillet2l-35 20fillet2v-10h-40fillet30z");
 ```
