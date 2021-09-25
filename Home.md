@@ -1,5 +1,6 @@
-Welcome to the pathbuilder wiki!
+# pathbuilder documentation!
 
+## Introduction
 Pathbuilder is a tool for openSCAD that make the creation of complex 2D shapes easier with a syntax similar to the one used for svg path. Pathbuilder supports the complete svg command set (except arc not complete yet)  and several extra commands to make the creation of 2d shapes as easy as possible.
 
 Insert filets or Chamfers at any point. Set the current angle and extend a line with the forward command to a set distance or up to a line or poly line.
