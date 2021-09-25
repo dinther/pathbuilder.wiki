@@ -33,9 +33,9 @@ An index of Functions, Modules, and Constants by name.
 ## K
 
 ## L
-
+* l (line)
 ## M
-* m (move to)
+* m (move)
 
 ## N
 
