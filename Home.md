@@ -3,20 +3,12 @@
 ## Introduction
 Pathbuilder is a tool for openSCAD that make the creation of complex 2D shapes easier with a syntax similar to the one used for svg path. Pathbuilder supports the complete svg command set (except arc not complete yet)  and several extra commands to make the creation of 2d shapes as easy as possible.
 
-Insert filets or Chamfers at any point. Set the current angle and extend a line with the forward command to a set distance or up to a line or poly line.
+You can place filets or Chamfers at any point. Extend lines up to an arbitrary boundary and much more.
 
-Typically the svg path syntax is represented in a single string.
+With pathbuilder there are two ways to use the command set. Typically the svg path syntax is represented by a single string. All commands and values are contained in that string. Using the single string method you can literally take the d attribute from a path in a .svg file and use it as is.
 
-With pathbuilder there are two ways to use the command set. All commands in a single sting or a chain of commands.
+However the power of openSCAD  is of course in its parametric design capabilities. Although you could string together a svg path string with the str command from openSCAD, it isn't exactly elegant.
 
-As a single string you can litterally take the path from a .svg file and use it as is.
+Therefore pathbuilder also offers support for every command directly in your code. These commands are chained and a polygon is drawn at the end of the command sequence. In this case you can pass in your parameters directly into pathbuilder commands as they are normal openSCAD modules.
 
-However the power of openSCAD  is of course in its parametric design capabilities. It is possible of course to use the str command from openSCAD to construct a path string
-
-But you can also call all the pathbuilder commands directly in your code. These commands are chained and a polygon is drawn at the end of the command sequence. You can pass in your parameters directly into pathbuilder commands as they are normal openSCAD modules.
-
-Each method has its own benefits. The command string is able to return either a point list or a shape depending how the string is passed to pathbuilder.
-
-A point list as output has the benefit that the list can be used and manipulated as deskredt. Module based commands can not return a value so they always produce a polygon at the end.
-
-:list: stuff
+Each method has its own benefits and drawbacks. The command string is able to return either a point list or a shape depending how the string is passed to pathbuilder. A point list as output has the benefit that the list can be manipulated. Module based commands can not return a value so they always produce a polygon at the end. But modules also allow a much finer grained control over the curve segmentation.
