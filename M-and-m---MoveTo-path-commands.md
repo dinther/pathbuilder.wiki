@@ -15,7 +15,7 @@ The first coordinate pair is always absolute, optional subsequent coordinate pai
 
 in string format
 ```
-svgShape("M 1,2 L 8,8 V 2");    //  draws a triangle with start x,y at 1,2
-svgShape("m 9,2 8,8 v -8");    //  same triangle as above with start x,y at 9,2
+svgShape("M 1,2 L 7,8 V 2");   //  draws a triangle with start x,y at 1,2
+svgShape("m 9,2 6,6 V 2");     //  same triangle as above with start x,y at 9,2
 ```
 Note in the second example that subsequent points are added relative to the start point because m is lowercase
