@@ -35,7 +35,7 @@ An index of Functions, Modules, and Constants by name.
 ## L
 * l (line)
 ## M
-* [m (move)](Move-to)
+* [m (move to)](Move-to)
 
 ## N
 
