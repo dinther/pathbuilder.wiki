@@ -53,7 +53,7 @@ Uppercase and lowercase commands are grouped together to avoid clutter.
 
 ## S
 * s (smooth cubic spline)
-* svgPath
+* svgPoints
 * svgShape
 
 
@@ -76,7 +76,7 @@ Uppercase and lowercase commands are grouped together to avoid clutter.
 
 # High level commands
 
-svgPath, svgShape
+svgPoints, svgShape
 
 # Path commands
 
