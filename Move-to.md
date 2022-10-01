@@ -8,7 +8,6 @@ MoveTo instruction must always be used as the first command to start a new path.
 `m(x,y) or m([x1,y1,x2,y2,...])`
 multiple coordinate pairs can be passed to the command module by means of a number list.
 
-Contrary to svg, pathbuilder only creates a single closed path. Therefore MoveTo is only ever used once at the start.
 The first coordinate pair is always absolute, optional subsequent coordinate pairs are treated as either relative to the first coordinate pair when the command is lowercase otherwise subsequent coordinate pairs are treated as absolute.
 
 ## Examples
